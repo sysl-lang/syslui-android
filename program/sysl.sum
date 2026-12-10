@@ -22,5 +22,6 @@ github.com/sysl-lang/syslui-sdl v0.2.25 sha256:ff797c848d165b90e37de22abcbf62de9
 github.com/sysl-lang/syslui-sdl v0.2.30 sha256:3573fb4c042ae0090e1a9b113b297d25cc6b9a3f6fa3bcbb9fafe9b25ea77a53
 github.com/sysl-lang/syslui-sdl v0.2.34 sha256:089f0b4400d89cdb85b408c1a68f560e6e82ce3c9ed68069fa542c12e484ca23
 github.com/sysl-lang/syslui-sdl v0.2.36 sha256:7b124faefb437ca8a7520925aef56641b005bf1def06187aed7fbeda8a416979
+github.com/sysl-lang/syslui-sdl v0.2.37 sha256:8e159f641d8d7bda03e14984b285a3600270d136c09eb133e0f2e25b9af426f6
 github.com/sysl-lang/toml v0.1.5 sha256:5d618ec1c07ca104a8e5b4b7f90b25a1c413c3be836767c46a3065ebc9f527c1
 github.com/sysl-lang/toml v0.1.6 sha256:595e3811bb96904c8f3496a14c4afc175cea6e28810dfb983bb6df6f49ba0728
